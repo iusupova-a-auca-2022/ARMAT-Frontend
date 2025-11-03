@@ -1,0 +1,1052 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>HomePage</title>
+
+        <link href='https://fonts.googleapis.com/css?family=Unbounded' rel='stylesheet'>
+        <link href='https://fonts.googleapis.com/css?family=Montserrat' rel='stylesheet'>
+        <link href='https://fonts.googleapis.com/css?family=Poppins' rel='stylesheet'>
+
+        <style>
+            * {
+                max-width: 1440px;
+                max-height: 4196px;
+                margin: 0px;
+                box-sizing: border-box;
+            }
+
+            body {
+                background-color: #0C111C;
+                width: 1440px;
+            }
+
+            header {
+                display: flex;
+                color: white;
+                width: 100%;
+                height: 74px;
+                align-items: center;
+                padding: 12px 60px;
+                justify-content: space-between;
+                border-bottom: 1px solid rgba(13, 153, 255, 0.5);
+            }
+
+            .title {
+                width: 151px;
+                height: 40px;
+                text-align: center;
+                font-size: 32px;
+                line-height: 40px;
+                font-family: "Unbounded";
+                font-weight: 700;
+            }
+
+            .menu {
+                display: flex;
+                list-style: none;
+                gap: 40px;
+                
+                height: 19px;
+            }
+
+            .menu a {
+                color: white;
+                text-decoration: none;
+            }
+
+            .menu li {
+                line-height: 100%;
+                font-family: "Unbounded";
+                font-weight: 400;
+                font-size: 15px;
+            }
+
+            .header_buttons {
+                display: flex;
+                width: 273px;
+                height: 50px;
+                align-items: center;
+                gap: 8px;
+            }
+
+            .sing_in {
+                background-color: #CA2C66;
+                color: white;
+                width: 106px;
+                height: 40px;
+                padding: 8px 28px;
+                border-radius: 16px;
+                border: none;
+                text-align: center;
+
+                font-family: "Montserrat";
+                font-weight: 500;
+                font-size: 15px;
+                line-height: 24px;
+            }
+
+            .regist {
+                background-color: #0C111C;
+                color: white;
+                width: 159px;
+                height: 40px;
+                padding: 8px 28px;
+                border: none;
+                text-align: center;
+
+                font-family: "Montserrat";
+                font-weight: 500;
+                font-size: 15px;
+                line-height: 24px;
+            }
+
+            .hero {
+                display: flex;
+                width: 1440px;
+                height: 680px;
+                color: white;
+            }
+
+            .hero_img {
+                background-size: cover;
+                width: 100%;
+            }
+
+            .hero_text {
+                position: absolute;
+                width: 835px;
+                height: 344px;
+                margin-top: 80px;
+                margin-left: 60px;
+                gap: 32px;
+            }
+
+            .headline {
+                width: 835px;
+                height: 160px;
+                line-height: 80px;
+                font-size: 52px;
+                font-family: "Unbounded";
+                font-weight: 700;
+            }
+
+            .desc {
+                width: 609px;
+                height: 72px;
+                line-height: 24px;
+                font-size: 16px;
+                font-family: "Montserrat";
+                font-weight: 500;
+                margin-top: 32px;
+            }
+
+            .hero_buttons {
+                display: flex;
+                width: 382px;
+                height: 48px;
+                gap: 16px;
+                margin-top: 32px;
+            }
+
+            .join, .event_join {
+                background-color: #0D99FF;
+                color: white;
+                width: 191px;
+                height: 48px;
+                padding: 12px 28px;
+                border-radius: 16px;
+                border: none;
+                text-align: center;
+
+                font-family: "Montserrat";
+                font-weight: 500;
+                font-size: 15px;
+                line-height: 24px;
+
+                transition: all 0.1s;
+            }
+
+            .join:hover {
+                background-color: #CA2C66;
+            }
+
+            .more {
+                background-color: transparent;
+                color: white;
+                width: 175px;
+                height: 48px;
+                padding: 12px 28px;
+                border: 1px solid rgb(13, 153, 255);
+                border-radius: 16px;
+                text-align: center;
+                
+                font-family: "Montserrat";
+                font-weight: 500;
+                font-size: 15px;
+                line-height: 24px;
+
+                transition: all 0.1s;
+            }
+
+            .more:hover {
+                border: 1px solid rgb(202, 44, 102);
+            }
+
+            .events_sec {
+                display: grid;
+                gap: 24px;
+                width: 100%;
+                margin-top: 24px;
+            }
+
+            .event_headline {
+                display: flex;
+                color: white;
+                width: 100%;
+                height: 45px;
+                padding-left: 60px;
+                padding-right: 60px;
+                align-items: center;
+                gap: 24px;
+            }
+
+            .event_title {
+                width: 1190px;
+                height: 45px;
+                font-family: "Unbounded";
+                font-weight: 700;
+                font-size: 36px;
+                line-height: 100%;
+            }
+
+            .event_all {
+                width: 58px;
+                height: 30px;
+                font-family: "Unbounded";
+                font-weight: 700;
+                font-size: 24px;
+                line-height: 100%;
+                float: right;
+            }
+
+            .events {
+                display: flex;
+                width: 100%;
+                padding-left: 60px;
+                padding-right: 60px;
+                gap: 24px;
+                flex-wrap: wrap;
+            }
+
+            .event {
+                display: flex;
+                
+                width: 648px;
+                max-height: 298px;
+                min-height: 257px;
+                gap: 24px;
+                padding: 24px;
+
+                border: 1px solid transparent;
+                border-radius: 24px;
+                background-image: linear-gradient(#0C111C, #0C111C),
+                    linear-gradient(to right, #0D99FF, #CA2C66);
+                background-origin: border-box;
+                background-clip: padding-box, border-box;
+            }
+
+            .event:hover {
+                background-image: linear-gradient(#CA2C66, #CA2C66),
+                    linear-gradient(to right, #CA2C66, #CA2C66);
+                border: 1px solid rgb(202, 44, 102);
+            }
+
+            .date {
+                color: white;
+                width: 110px;
+                height: 128px;
+                text-align: right;
+            }
+
+            .day {
+                height: 80px;
+                font-family: "Poppins";
+                font-weight: 600;
+                font-size: 80px;
+                line-height: 80px;
+            }
+
+            .month {
+                height: 48px;
+                font-family: "Poppins";
+                font-weight: 700;
+                font-size: 32px;
+                line-height: 100%;
+            }
+
+            .event_text {
+                display: grid;
+                color: white;
+                gap: 20px;
+                width: 462px;
+                max-height: 250px;
+                min-height: 209px;
+                font-family: "Montserrat";
+            }
+
+            .event_subtitle {
+                margin-top: 0px;
+                font-weight: 600;
+                font-size: 34px;
+            }
+
+            .text {
+                height: 40px;
+                font-weight: 400;
+                font-size: 16px;
+            }
+
+            .address {
+                height: 20px;
+                font-weight: 500;
+                font-size: 16px;
+            }
+
+            .news_sec {
+                display: grid;
+                gap: 24px;
+                width: 100%;
+                height: 961px;
+                margin-top: 96px;
+            }
+
+            .news {
+                display: flex;
+                gap: 24px;
+                width: 100%;
+                padding-left: 60px;
+                padding-right: 60px;
+                flex-wrap: wrap;
+            }
+
+            .news_tab {
+                display: grid;
+                width: 424px;
+                height: 434px;
+                color: white;
+
+                border: 1px solid transparent;
+                border-radius: 24px;
+                background-image: linear-gradient(#0C111C, #0C111C),
+                    linear-gradient(to right, #0D99FF, #CA2C66);
+                background-origin: border-box;
+                background-clip: padding-box, border-box;
+
+                transition: all 0.1s;
+            }
+
+            .news_tab:hover {
+                color: #0D99FF;
+                border: 1px solid rgba(13, 153, 255);
+            }
+
+            .news_top {
+                position: relative;
+                display: flex;
+            }
+
+            .news_img {
+                border-radius: 24px;
+                width: 422px;
+                height: 281px;
+            }
+
+            .news_pop {
+                position: absolute;
+                bottom: 21px;
+                left: 21px;
+                padding: 4px 12px;
+
+                border-radius: 16px;
+                border-none;
+                background-color: #5E0DFF;
+                text-align: center;
+            }
+
+            .news_link {
+                color: white;
+                height: 15px;
+                text-transform: lowercase;
+                text-decoration: none;
+
+                font-family: "Unbounded";
+                font-weight: 400;
+                font-size: 12px;
+                line-height: 100%;
+            }
+
+            .news_content {
+                height: 153px;
+                border-radius: 24px;
+                padding: 24px;
+            }
+
+            .news_title {
+                width: 376px;
+                height: 64px;
+
+                overflow: hidden;
+                display: -webkit-box;
+                -webkit-line-clamp: 2;
+                -webkit-box-orient: vertical;
+                
+                font-family: "Montserrat";
+                font-weight: 600;
+                font-size: 22px;
+                line-height: 32px;
+            }
+
+            .news_time {
+                display: flex;
+                align-items: center;
+                margin-top: 24px;
+                
+                width: 254.42px;
+                height: 16px;
+                color: #A9A9A9;
+                gap: 16px;
+
+                text-transform: uppercase;
+                font-family: "Montserrat";
+                font-weight: 500;
+                font-size: 14px;
+                line-height: 100%;
+            }
+
+            .news_date, .news_clock {
+                display: flex;
+                gap: 4px;
+                align-items: center;
+            }
+
+            .articles_sec{
+                display: grid;
+                gap: 24px;
+                width: 100%;
+                height: 863px;
+                margin-top: 96px;
+
+                font-family: "Montserrat";
+            }
+
+            .articles {
+                display: grid;
+                grid-template-columns: repeat(2, 1fr);
+                gap: 24px;
+                width: 100%;
+                padding-left: 60px;
+                padding-right: 60px;
+            }
+
+            .article {
+                display: grid;
+                color: white;
+                width: 652px;
+                height: 142px;
+                padding: 24px;
+                gap: 16px;
+
+                border: 1px solid transparent;
+                border-radius: 24px;
+                background-image: linear-gradient(#0C111C, #0C111C),
+                    linear-gradient(to right, #0D99FF, #CA2C66);
+                background-origin: border-box;
+                background-clip: padding-box, border-box;
+
+                transition: all 0.1s;
+            }
+
+            .article:hover {
+                background-image: linear-gradient(#0D99FF, #0D99FF),
+                    linear-gradient(to right, #0D99FF, #0D99FF);
+                border: 1px solid rgb(13, 153, 255);
+            }
+
+            .arc_title {
+                width: 604px;
+                max-height: 58px;
+                min-height: 29px;
+
+                font-weight: 600;
+                font-size: 24px;
+            }
+
+            .article p {
+                width: 604px;
+                height: 17px;
+                font-weight: 500;
+                font-size: 14px;
+            }
+
+            .facts_sec {
+                display: grid;
+                width: 100%;
+                height: 408px;
+                margin-top: 96px;
+                gap: 24px;
+            }
+
+            .facts_first, .facts_second {
+                display: flex;
+                width: 100%;
+                max-height: 207px;
+                min-height: 177px;
+                padding-left: 60px;
+                padding-right: 60px;
+                gap: 16px;
+            }
+
+            .fact {
+                display: grid;
+                color: #CA2C66;
+                padding: 24px;
+                width: 429.33px;
+                max-height: 207px;
+                min-height: 177px;
+                border-radius: 24px;
+
+                transition: all 0.3s ease-in-out;
+            }
+
+            .fact:hover {
+                color: white;
+                background-color: #CA2C66;
+                transition: all 0.1s;
+            }
+
+            .num {
+            
+                height: 99px;
+                font-family: "Unbounded";
+                font-weight: 600;
+                font-size: 80px;
+                line-height: 100%;
+            }
+
+            .part {
+                color: white;
+                width: 381.33px;
+                height: 60px;
+                font-family: "Unbounded";
+                font-weight: 700;
+                font-size: 24px;
+                line-height: 100%;
+            }
+
+            footer {
+                display: grid;
+                gap: 24px;
+            }
+
+            .bottom {
+                display: flex;
+                color: white;
+                width: 100%;
+                height: 64px;
+                align-items: center;
+                padding: 12px 60px;
+                justify-content: space-between;
+                border-bottom: 1px solid rgba(13, 153, 255, 0.5);
+                margin-top: 96px;
+            }
+
+            .rights {
+                display: flex;
+                color: white;
+                height: 39px;
+                padding: 12px 60px;
+                justify-content: space-between;
+                
+                font-family: "Unbounded";
+                font-weight: 400;
+                font-size: 12px;
+                line-height: 100%;
+            }
+        </style>
+    </head>
+    
+    <body>
+        <header>
+            <div class="title"><b>ARMAT</b></div>
+            
+            <ul class="menu">
+                <li><a href="https://localhost:44300/about">О нас</a></li>
+                <li><a href="https://localhost:44300/courses">Курсы</a></li>
+                <li><a href="https://localhost:44300/articles">Статьи</a></li>
+                <li><a href="https://localhost:44300/news">Новости</a></li>
+                <li><a href="https://localhost:44300/events">Мероприятия</a></li>
+                <li><a href="https://localhost:44300/contacts">Контакты</a></li>
+            </ul>
+
+            <div class="header_buttons">
+                <button class="sing_in">
+                    Войти
+                </button>
+
+                <button class="regist">
+                    Регистрация
+                </button>
+            </div>
+        </header>
+        
+        <main>
+            <section class="hero">
+                <img class="hero_img" src="https://localhost:44300/media/ARMATimage.jpg?v=kxYUGrw8EmNcJu9CHySi9j-lqKzLSyksvHFZNuESehQ" alt="Robot">
+                
+                <section class="hero_text">
+                    <h1 class="headline"><b>Будущее робототехники начинается здесь</b></h1>
+                
+                    <p class="desc">Ассоциация робототехники, мехатроники и 
+                        аддитивных технологий Кыргызской Республики объединяет талантливых специалистов,
+                        бизнес и образовательные учреждения для развития отрасли.</p>
+
+                    <div class="hero_buttons">
+                        <button class="join">Присоединиться</button>
+                        <button class="more">Узнать больше</button>
+                    </div>
+                </section>
+            </section>
+            
+            <section class="content">
+                <section class="events_sec">
+                    <section class="event_headline">
+                        <h2 class="event_title"><b>Ближайшие события</b></h2>
+                        <p class="event_all"><b>Все</b></p>
+
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M8.91003 19.9201L15.43 13.4001C16.2 12.6301 16.2 11.3701 15.43 10.6001L8.91003 4.08008" 
+                            stroke="#FFFFFF" stroke-width="3" stroke-miterlimit="10" stroke-linecap="square" stroke-linejoin="miter"/>
+                        </svg>
+                    </section>
+
+                    <section class="events">
+                        <section class="event">
+                            <div class="date">
+                                <div class="day"><b>15</b></div>
+                                <div class="month"><b>окт</b></div>
+                            </div>
+
+                            <div class="event_text">
+                                <h3 class="event_subtitle">Хакатон по робототехнике 2025</h3>
+
+                                <p class="text">48-часовой марафон разработки робототехнических решений для сельского хозяйства</p>
+                                <p class="address">КРСУ, Бишкек</p>
+
+                                <button class="event_join">Присоединиться</button>
+                            </div>
+                        </section>
+
+                        <section class="event">
+                            <div class="date">
+                                <div class="day"><b>23</b></div>
+                                <div class="month"><b>нояб</b></div>
+                            </div>
+
+                            <div class="event_text">
+                                <h3 class="event_subtitle">Международная выставка дронов</h3>
+
+                                <p>Демонстрация последних разработок в области БПЛА и автономных систем</p>
+                                <p>Выставочный центр Ала-Тоо</p>
+
+                                <button class="event_join">Присоединиться</button>
+                            </div>
+                        </section>
+
+                        <section class="event">
+                            <div class="date">
+                                <div class="day"><b>03</b></div>
+                                <div class="month"><b>дек</b></div>
+                            </div>
+
+                            <div class="event_text">
+                                <h3 class="event_subtitle">Битва роботов КР 2025</h3>
+
+                                <p>Первый национальный турнир по робобитвам среди школьников и студентов</p>
+                                <p>ОШГУ, Ош</p>
+
+                                <button class="event_join">Присоединиться</button>
+                            </div>
+                        </section>
+                    </section>
+                </section>
+
+                <section class="news_sec">
+                    <section class="event_headline">
+                        <h2 class="event_title"><b>Последние новости</b></h2>
+                        <p class="event_all"><b>Все</b></p>
+
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M8.91003 19.9201L15.43 13.4001C16.2 12.6301 16.2 11.3701 15.43 10.6001L8.91003 4.08008" 
+                            stroke="#FFFFFF" stroke-width="3" stroke-miterlimit="10" stroke-linecap="square" stroke-linejoin="miter"/>
+                        </svg>
+                    </section>
+
+                    <section class="news">
+                        <section class="news_tab">
+                            <div class="news_top">
+                                <img class="news_img" src="https://localhost:44300/media/News1.jpg?v=FyKnEm0ZEancNk3ClbOi0kAu4EX4ffH5QyY5EPlp2JU">
+                                <div class="news_pop"><a class="news_link" href="">ТЕХНОЛОГИИ И ИННОВАЦИИ</a></div>
+                            </div>
+
+                            <section class="news_content">
+                                <div class="news_title">Инновации в 3D-печати и аддитивных технологиях</div>
+
+                                <div class="news_time">
+                                    <div class="news_date">
+                                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                            <path d="M8 2V5" stroke="#A9A9A9" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+                                            <path d="M16 2V5" stroke="#A9A9A9" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+                                            <path d="M3.5 9.09009H20.5" stroke="#A9A9A9" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+                                            <path d="M21 8.5V17C21 20 19.5 22 16 22H8C4.5 22 3 20 3 17V8.5C3 5.5 4.5 3.5 8 3.5H16C19.5 3.5 21 5.5 21 8.5Z" stroke="#A9A9A9" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+                                            <path d="M15.6947 13.7H15.7037" stroke="#A9A9A9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                            <path d="M15.6947 16.7H15.7037" stroke="#A9A9A9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                            <path d="M11.9955 13.7H12.0045" stroke="#A9A9A9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                            <path d="M11.9955 16.7H12.0045" stroke="#A9A9A9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                            <path d="M8.29431 13.7H8.30329" stroke="#A9A9A9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                            <path d="M8.29431 16.7H8.30329" stroke="#A9A9A9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                        </svg>
+
+                                        <p>27 сентября, 2024</p>
+                                    </div>
+                                    
+                                    <div class="news_clock">
+                                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                            <path d="M22 12C22 17.52 17.52 22 12 22C6.48 22 2 17.52 2 12C2 6.48 6.48 2 12 2C17.52 2 22 6.48 22 12Z" stroke="#A9A9A9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                            <path d="M15.7099 15.18L12.6099 13.33C12.0699 13.01 11.6299 12.24 11.6299 11.61V7.51001" stroke="#A9A9A9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                        </svg>
+
+                                        <p>2 мин</p>
+                                    </div>
+                                </div>
+                            </section>
+                        </section>
+
+                        <section class="news_tab">
+                            <div class="news_top">
+                                <img class="news_img" src="https://localhost:44300/media/News2.jpg?v=r562cePePOZ7z-m-iMtWlouZD4Um9JGBIwlwvmW8mlk">
+                                <div class="news_pop"><a class="news_link" href="">БИЗНЕС И ИНДУСТРИЯ</a></div>
+                            </div>
+                        
+                            <section class="news_content">
+                                <div class="news_title">Стартап по агро-дронам привлек $500K инвестиций</div>
+
+                                <div class="news_time">
+                                    <div class="news_date">
+                                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                            <path d="M8 2V5" stroke="#A9A9A9" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+                                            <path d="M16 2V5" stroke="#A9A9A9" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+                                            <path d="M3.5 9.09009H20.5" stroke="#A9A9A9" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+                                            <path d="M21 8.5V17C21 20 19.5 22 16 22H8C4.5 22 3 20 3 17V8.5C3 5.5 4.5 3.5 8 3.5H16C19.5 3.5 21 5.5 21 8.5Z" stroke="#A9A9A9" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+                                            <path d="M15.6947 13.7H15.7037" stroke="#A9A9A9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                            <path d="M15.6947 16.7H15.7037" stroke="#A9A9A9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                            <path d="M11.9955 13.7H12.0045" stroke="#A9A9A9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                            <path d="M11.9955 16.7H12.0045" stroke="#A9A9A9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                            <path d="M8.29431 13.7H8.30329" stroke="#A9A9A9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                            <path d="M8.29431 16.7H8.30329" stroke="#A9A9A9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                        </svg>
+
+                                        <p>27 сентября, 2024</p>
+                                    </div>
+
+                                    <div class="news_clock">
+                                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                            <path d="M22 12C22 17.52 17.52 22 12 22C6.48 22 2 17.52 2 12C2 6.48 6.48 2 12 2C17.52 2 22 6.48 22 12Z" stroke="#A9A9A9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                            <path d="M15.7099 15.18L12.6099 13.33C12.0699 13.01 11.6299 12.24 11.6299 11.61V7.51001" stroke="#A9A9A9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                        </svg>
+
+                                        <p>2 мин</p>
+                                    </div>
+                                </div>
+                            </section>
+                        </section>
+
+                        <section class="news_tab">
+                            <div class="news_top">
+                                <img class="news_img" src="https://localhost:44300/media/News3.jpg?v=mZC-r5sXGCO6IdMjG1q6E1AwfRt_NepsvYLdhFPl1Cw">
+                                <div class="news_pop"><a class="news_link" href="">ЗАКОНОДАТЕЛЬСТВО И РЕГУЛИРОВАНИЕ</a></div>
+                            </div>
+                        
+                            <section class="news_content">
+                                <div class="news_title">Подписан меморандум с Южной Кореей по робототехнике</div>
+
+                                <div class="news_time">
+                                    <div class="news_date">
+                                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                            <path d="M8 2V5" stroke="#A9A9A9" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+                                            <path d="M16 2V5" stroke="#A9A9A9" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+                                            <path d="M3.5 9.09009H20.5" stroke="#A9A9A9" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+                                            <path d="M21 8.5V17C21 20 19.5 22 16 22H8C4.5 22 3 20 3 17V8.5C3 5.5 4.5 3.5 8 3.5H16C19.5 3.5 21 5.5 21 8.5Z" stroke="#A9A9A9" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+                                            <path d="M15.6947 13.7H15.7037" stroke="#A9A9A9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                            <path d="M15.6947 16.7H15.7037" stroke="#A9A9A9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                            <path d="M11.9955 13.7H12.0045" stroke="#A9A9A9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                            <path d="M11.9955 16.7H12.0045" stroke="#A9A9A9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                            <path d="M8.29431 13.7H8.30329" stroke="#A9A9A9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                            <path d="M8.29431 16.7H8.30329" stroke="#A9A9A9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                        </svg>
+
+                                        <p>27 сентября, 2024</p>
+                                    </div>
+
+                                    <div class="news_clock">
+                                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                            <path d="M22 12C22 17.52 17.52 22 12 22C6.48 22 2 17.52 2 12C2 6.48 6.48 2 12 2C17.52 2 22 6.48 22 12Z" stroke="#A9A9A9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                            <path d="M15.7099 15.18L12.6099 13.33C12.0699 13.01 11.6299 12.24 11.6299 11.61V7.51001" stroke="#A9A9A9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                        </svg>
+
+                                        <p>2 мин</p>
+                                    </div>
+                                </div>
+                            </section>
+                        </section>
+
+                        <section class="news_tab">
+                            <div class="news_top">
+                                <img class="news_img" src="https://localhost:44300/media/News4.jpg?v=dcMFM70Yh1C1bW0-NrACDsleZHzcvUX3Zi3W6KiOvv0">
+                                <div class="news_pop"><a class="news_link" href="">ОБРАЗОВАНИЕ</a></div>
+                            </div>
+                        
+                            <section class="news_content">
+                                <div class="news_title">Школьники из Оша выиграли международную олимпиаду</div>
+
+                                <div class="news_time">
+                                    <div class="news_date">
+                                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                            <path d="M8 2V5" stroke="#A9A9A9" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+                                            <path d="M16 2V5" stroke="#A9A9A9" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+                                            <path d="M3.5 9.09009H20.5" stroke="#A9A9A9" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+                                            <path d="M21 8.5V17C21 20 19.5 22 16 22H8C4.5 22 3 20 3 17V8.5C3 5.5 4.5 3.5 8 3.5H16C19.5 3.5 21 5.5 21 8.5Z" stroke="#A9A9A9" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+                                            <path d="M15.6947 13.7H15.7037" stroke="#A9A9A9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                            <path d="M15.6947 16.7H15.7037" stroke="#A9A9A9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                            <path d="M11.9955 13.7H12.0045" stroke="#A9A9A9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                            <path d="M11.9955 16.7H12.0045" stroke="#A9A9A9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                            <path d="M8.29431 13.7H8.30329" stroke="#A9A9A9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                            <path d="M8.29431 16.7H8.30329" stroke="#A9A9A9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                        </svg>
+
+                                        <p>27 сентября, 2024</p>
+                                    </div>
+
+                                    <div class="news_clock">
+                                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                            <path d="M22 12C22 17.52 17.52 22 12 22C6.48 22 2 17.52 2 12C2 6.48 6.48 2 12 2C17.52 2 22 6.48 22 12Z" stroke="#A9A9A9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                            <path d="M15.7099 15.18L12.6099 13.33C12.0699 13.01 11.6299 12.24 11.6299 11.61V7.51001" stroke="#A9A9A9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                        </svg>
+                                    
+                                        <p>2 мин</p>
+                                    </div>
+                                </div>
+                            </section>
+                        </section>
+
+                        <section class="news_tab">
+                            <div class="news_top">
+                                <img class="news_img" src="https://localhost:44300/media/News5.jpg?v=A-FpKe-b9QeFqsstL7skp2lY8oa4WScH9zpoKzNHDKM">
+                                <div class="news_pop"><a class="news_link" href="">НАУКА И ИССЛЕДОВАНИЯ</a></div>
+                            </div>
+                        
+                            <section class="news_content">
+                                <div class="news_title">Получен грант на исследование swarm robotics</div>
+
+                                <div class="news_time">
+                                    <div class="news_date">
+                                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                            <path d="M8 2V5" stroke="#A9A9A9" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+                                            <path d="M16 2V5" stroke="#A9A9A9" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+                                            <path d="M3.5 9.09009H20.5" stroke="#A9A9A9" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+                                            <path d="M21 8.5V17C21 20 19.5 22 16 22H8C4.5 22 3 20 3 17V8.5C3 5.5 4.5 3.5 8 3.5H16C19.5 3.5 21 5.5 21 8.5Z" stroke="#A9A9A9" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+                                            <path d="M15.6947 13.7H15.7037" stroke="#A9A9A9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                            <path d="M15.6947 16.7H15.7037" stroke="#A9A9A9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                            <path d="M11.9955 13.7H12.0045" stroke="#A9A9A9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                            <path d="M11.9955 16.7H12.0045" stroke="#A9A9A9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                            <path d="M8.29431 13.7H8.30329" stroke="#A9A9A9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                            <path d="M8.29431 16.7H8.30329" stroke="#A9A9A9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                        </svg>
+
+                                        <p>27 сентября, 2024</p>
+                                    </div>
+
+                                    <div class="news_clock">
+                                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                            <path d="M22 12C22 17.52 17.52 22 12 22C6.48 22 2 17.52 2 12C2 6.48 6.48 2 12 2C17.52 2 22 6.48 22 12Z" stroke="#A9A9A9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                            <path d="M15.7099 15.18L12.6099 13.33C12.0699 13.01 11.6299 12.24 11.6299 11.61V7.51001" stroke="#A9A9A9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                        </svg>
+                                    
+                                        <p>2 мин</p>
+                                    </div>
+                                </div>
+                            </section>
+                        </section>
+
+                        <section class="news_tab">
+                            <div class="news_top">
+                                <img class="news_img" src="https://localhost:44300/media/News6.jpg?v=i203fZX0I92VJAm1WsZe8zAavEZRVYONH0S503xYijQ">
+                                <div class="news_pop"><a class="news_link" href="">СОРЕВНОВАНИЯ И СПОРТ</a></div>
+                            </div>
+                        
+                            <section class="news_content">
+                                <div class="news_title">Сборная КР вышла в финал World Drone Prix</div>
+
+                                <div class="news_time">
+                                    <div class="news_date">
+                                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                            <path d="M8 2V5" stroke="#A9A9A9" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+                                            <path d="M16 2V5" stroke="#A9A9A9" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+                                            <path d="M3.5 9.09009H20.5" stroke="#A9A9A9" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+                                            <path d="M21 8.5V17C21 20 19.5 22 16 22H8C4.5 22 3 20 3 17V8.5C3 5.5 4.5 3.5 8 3.5H16C19.5 3.5 21 5.5 21 8.5Z" stroke="#A9A9A9" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+                                            <path d="M15.6947 13.7H15.7037" stroke="#A9A9A9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                            <path d="M15.6947 16.7H15.7037" stroke="#A9A9A9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                            <path d="M11.9955 13.7H12.0045" stroke="#A9A9A9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                            <path d="M11.9955 16.7H12.0045" stroke="#A9A9A9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                            <path d="M8.29431 13.7H8.30329" stroke="#A9A9A9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                            <path d="M8.29431 16.7H8.30329" stroke="#A9A9A9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                        </svg>
+
+                                        <p>27 сентября, 2024</p>
+                                    </div>
+
+                                    <div class="news_clock">
+                                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                            <path d="M22 12C22 17.52 17.52 22 12 22C6.48 22 2 17.52 2 12C2 6.48 6.48 2 12 2C17.52 2 22 6.48 22 12Z" stroke="#A9A9A9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                            <path d="M15.7099 15.18L12.6099 13.33C12.0699 13.01 11.6299 12.24 11.6299 11.61V7.51001" stroke="#A9A9A9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                        </svg>
+                                    
+                                        <p>2 мин</p>
+                                    </div>
+                                </div>
+                            </section>
+                        </section>
+                    </section>
+                </section>
+
+                <section class="articles_sec">
+                    <section class="event_headline">
+                        <h2 class="event_title"><b>Статьи</b></h2>
+                        <p class="event_all"><b>Все</b></p>
+
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M8.91003 19.9201L15.43 13.4001C16.2 12.6301 16.2 11.3701 15.43 10.6001L8.91003 4.08008" 
+                            stroke="#FFFFFF" stroke-width="3" stroke-miterlimit="10" stroke-linecap="square" stroke-linejoin="miter"/>
+                        </svg>
+                    </section>
+
+                    <div class="articles">
+                        <div class="article">
+                            <div class="arc_title">Закон КР "О беспилотных авиационных системах"</div>
+                            <p>Опубликовано: 15 октября, 2025</p>
+                        </div>
+                        
+                        <div class="article">
+                            <div class="arc_title">Первый дом, напечатанный на 3D-принтере в Бишкеке: репортаж</div>
+                            <p>Опубликовано: 12 октября, 2025</p>
+                        </div>
+
+                        <div class="article">
+                            <div class="arc_title">Утверждены правила полетов БПЛА в городах</div>
+                            <p>Опубликовано: 10 октября, 2025</p>
+                        </div>
+
+                        <div class="article">
+                            <div class="arc_title">Глава ассоциации: 5 главных вызовов для робототехники КР</div>
+                            <p>Опубликовано: 08 октября, 2025</p>
+                        </div>
+
+                        <div class="article">
+                            <div class="arc_title">Адаптация ISO стандартов по робототехнике в КР: что изменится</div>
+                            <p>Опубликовано: 05 октября, 2025</p>
+                        </div>
+
+                        <div class="article">
+                            <div class="arc_title">ROS vs ROS2: какую операционную систему выбрать для робота</div>
+                            <p>Опубликовано: 03 октября, 2025</p>
+                        </div>
+
+                        <div class="article">
+                            <div class="arc_title">Как дроны увеличивают урожайность на 25%: кейсы из Чуйской области</div>
+                            <p>Опубликовано: 01 октября, 2025</p>
+                        </div>
+
+                        <div class="article">
+                            <div class="arc_title">Утверждены правила полетов БПЛА в городах</div>
+                            <p>Опубликовано: 28 сентября, 2025</p>
+                        </div>
+
+                        <div class="article">
+                            <div class="arc_title">3D-печать в промышленности: как КР может стать региональным хабом</div>
+                            <p>Опубликовано: 25 сентября, 2025</p>
+                        </div>
+
+                        <div class="article">
+                            <div class="arc_title">ROS vs ROS2: какую операционную систему выбрать для робота</div>
+                            <p>Опубликовано: 22 сентября, 2025</p>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="facts_sec">
+                    <section class="facts_first">
+                        <section class="fact">
+                            <div class="num">50</div>
+                            <div class="part"><b>членов ассоциации</b></div>
+                        </section>
+
+                        <section class="fact">
+                            <div class="num">15</div>
+                            <div class="part"><b>проектов в разработке</b></div>
+                        </section>
+
+                        <section class="fact">
+                            <div class="num">100+</div>
+                            <div class="part"><b>студентов обучено</b></div>
+                        </section>
+                    </section>
+
+                    <section class="facts_second">
+                        <section class="fact">
+                            <div class="num">12</div>
+                            <div class="part"><b>курсов</b></div>
+                        </section>
+
+                        <section class="fact">
+                            <div class="num">8</div>
+                            <div class="part"><b>образовательных программ</b></div>
+                        </section>
+
+                        <section class="fact">
+                            <div class="num">8</div>
+                            <div class="part"><b>образовательных программ</b></div>
+                        </section>
+                    </section>
+                </section>
+            </section>
+        </main>
+
+        <footer>
+            <section class="bottom">
+                <div class="title"><b>ARMAT</b></div>
+            
+                <ul class="menu">
+                    <li><a href="https://localhost:44300/about">О нас</a></li>
+                    <li><a href="https://localhost:44300/courses">Курсы</a></li>
+                    <li><a href="https://localhost:44300/articles">Статьи</a></li>
+                    <li><a href="https://localhost:44300/news">Новости</a></li>
+                    <li><a href="https://localhost:44300/events">Мероприятия</a></li>
+                    <li><a href="https://localhost:44300/contacts">Контакты</a></li>
+                </ul>
+            </section>
+
+            <section class="rights">
+                <p>© 2025 ARMAT. Все права защищены</p>
+            </section>
+        </footer>
+    </body>
+</html>
